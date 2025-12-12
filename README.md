@@ -85,3 +85,15 @@ Contributions are welcome! Please follow these steps:
 ## 📄 License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+## 📸 Screenshots
+
+### Logo
+![CareerBridge Logo](src/main/resources/static/images/logo.png)
+
+### User Interface
+| | |
+|:-------------------------:|:-------------------------:|
+| **Admin Dashboard** <br> ![Admin Dashboard](src/main/resources/static/images/screenshots/admin_dashboard.png) | **Job Creation** <br> ![Job Creation](src/main/resources/static/images/screenshots/job_creation.png) |
+| **Application Form** <br> ![Application Form](src/main/resources/static/images/screenshots/application_form.png) | **Login** <br> ![Login](src/main/resources/static/images/screenshots/login.png) |
+| **Registration** <br> ![Registration](src/main/resources/static/images/screenshots/registration.png) | |
